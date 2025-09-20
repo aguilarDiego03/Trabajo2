@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página con Carrusel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    Comidas tipicas de mexico</header>
+
+    <main>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: #e3f2fd;" data-bs-theme="light">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">Inicio</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                  <a class="nav-link active" aria-current="page" href="#">Origenes</a>
+                  <a class="nav-link" href="#">Impacto</a>
+                  <a class="nav-link" href="#">Tacos</a>
+                  <a class="nav-link" href="#">Tamales</a>
+                  <a class="nav-link" href="#">Pozole</a>
+                </div>
+              </div>
+            </div>
+          </nav>
+    <p>La gastronomía mexicana es un reflejo vivo de la historia, la cultura y la diversidad del país. Más que un conjunto de recetas, constituye una herencia ancestral que ha sabido adaptarse y transformarse a lo largo del tiempo.
+        Desde las civilizaciones prehispánicas hasta la influencia europea, pasando por el mestizaje y las migraciones posteriores, la cocina mexicana ha forjado una identidad única que hoy trasciende fronteras y 
+        es reconocida a nivel mundial como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO (2010)..</p>
+
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="img/chileennogada.jpg" class="d-block w-100" alt="Imagen 1">
+        </div>
+        <div class="carousel-item">
+            <img src="img/flautas.jpg" class="d-block w-100" alt="Imagen 2">
+        </div>
+        <div class="carousel-item">
+            <img src="img/mole.jpg" class="d-block w-100" alt="Imagen 3">
+        </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <h2>Origenes</h2>
+    <p>El origen de los platillos mexicanos se encuentra en la base alimentaria de los pueblos originarios, donde el maíz, el frijol, el chile, la calabaza, el jitomate y el cacao conformaban la dieta fundamental. 
+        Estos ingredientes no eran solamente alimentos, sino elementos cargados de simbolismo religioso y social. La llegada de los españoles en el siglo XVI transformó de manera profunda la cocina, al introducir carnes de cerdo, res y pollo, además del trigo, el arroz y los lácteos. 
+        La combinación de ambas tradiciones dio lugar a una cocina mestiza, en la que la creatividad y la identidad se expresan en platillos que aún hoy mantienen vigencia.
+    </p>
+
+<h2>Impacto</h2>
+    <p>El impacto de la gastronomía mexicana va mucho más allá de la mesa. En el plano cultural, refleja la cosmovisión indígena, donde el maíz simboliza la vida misma, y marca el calendario festivo con platillos que acompañan celebraciones como el Día de Muertos o la Independencia. 
+        En el ámbito social, la preparación colectiva de alimentos como tamales o mole fortalece la cohesión comunitaria y los vínculos familiares. Desde la perspectiva económica, la cocina mexicana es motor del turismo y un embajador cultural que coloca a México en el mapa gastronómico mundial.
+        Finalmente, su impacto global se observa en la difusión de ingredientes como el cacao, el jitomate, el chile y la vainilla, que transformaron las cocinas de Europa, Asia y África.
+    </p>
+
+    <div class="contenedor">
+        <div class="bloque">
+            <h3>Tacos</h3>
+        <p>Son los mas representativos de mexico, El taco tiene raíces prehispánicas. Antes de la llegada de los españoles, las culturas mesoamericanas ya usaban la tortilla de maíz como base para envolver alimentos y facilitar su consumo. De hecho, 
+            la tortilla era vista como una especie de “cuchara comestible” que permitía transportar el alimento sin necesidad de utensilios.Con la colonización, llegaron nuevos ingredientes como el cerdo, la res y el pollo, lo que amplió las posibilidades de rellenos
+        </p>
+        <img src="img/tacos.jpg" alt="Imagen 1">
+        </div>
+        <div class="bloque">
+            <h3>Tamales</h3>
+        <p>El tamal es uno de los platillos más antiguos de México. Su historia se remonta a las culturas prehispánicas, donde ya se preparaban hace más de 5,000 años. El término “tamal” proviene del náhuatl tamalli, que significa “envuelto”.
+            En aquellas épocas, el tamal tenía un valor ritual: se ofrecía a los dioses y acompañaba ceremonias religiosas. Además, era un alimento práctico para los guerreros y viajeros, ya que al estar envuelto en hojas de maíz o plátano era fácil de transportar y conservar.
+        </p>
+        <img src="img/tamales.jpg" alt="Imagen 2">
+        </div>
+        <div class="bloque">
+            <h3>Pozole</h3>
+        <p>El pozole tiene raíces prehispánicas, asociado a los pueblos nahuas y mexicas. Originalmente era un platillo ceremonial, preparado en festividades religiosas y en rituales para honrar a los dioses. 
+            Según fuentes históricas, en algunos casos se utilizaba carne humana en estas ceremonias, práctica que desapareció con la llegada de los españoles.Con la colonización, la receta evolucionó: la carne humana fue reemplazada por cerdo o pollo, y se incorporaron especias y técnicas europea
+        </p>
+        <img src="img/pozole.jpg" alt="Imagen 3">
+        </div>
+    </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
